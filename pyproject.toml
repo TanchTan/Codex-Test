@@ -1,0 +1,18 @@
+[project]
+name = "competitor-weekly-tracker"
+version = "0.1.0"
+description = "Weekly competitor changelog tracker with ONES page publishing"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "beautifulsoup4>=4.12.3",
+  "python-dateutil>=2.9.0.post0",
+  "requests>=2.32.3",
+  "openai>=1.58.1"
+]
+
+[project.scripts]
+competitor-tracker = "competitor_tracker.main:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
